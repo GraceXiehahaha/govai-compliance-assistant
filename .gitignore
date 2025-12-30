@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+*.tmp
+
+# Data folders (do NOT commit real data)
+data/raw_docs/*
+data/processed/*
+data/vectors/*
+!data/raw_docs/.gitkeep
+!data/processed/.gitkeep
+!data/vectors/.gitkeep
